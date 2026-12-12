@@ -1,9 +1,7 @@
 <script setup>
-
+import Home from "./pages/Home.vue";
 </script>
 
 <template>
-    <main>
-        <h2>Hallo</h2>
-    </main>
+    <Home/>
 </template>
