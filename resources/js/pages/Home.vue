@@ -1,4 +1,3 @@
-
 <script setup>
 const startGame = () => {
     console.log('Start Mastermind');
@@ -48,44 +47,12 @@ const openSettings = () => {
             </p>
 
         </section>
-
-        <!-- Mascot / game illustration -->
-        <section class="relative z-10 flex flex-col items-center">
-
-            <div class="relative flex h-44 w-44 items-center justify-center rounded-full border-8 border-white/30 bg-gradient-to-br from-pink-300 to-red-500 shadow-[0_12px_0_rgba(100,30,50,0.5)]">
-
-                <div class="absolute -top-5 left-5 h-12 w-12 rounded-full bg-yellow-300 shadow-lg"></div>
-
-                <div class="flex gap-5">
-                    <div class="h-7 w-6 rounded-full bg-white shadow-inner">
-                        <div class="ml-2 mt-2 h-3 w-3 rounded-full bg-slate-900"></div>
-                    </div>
-                    <div class="h-7 w-6 rounded-full bg-white shadow-inner">
-                        <div class="ml-2 mt-2 h-3 w-3 rounded-full bg-slate-900"></div>
-                    </div>
-                </div>
-
-                <div class="absolute bottom-8 text-3xl">⌣</div>
-
-                <div class="absolute -right-5 top-8 rotate-12 text-5xl">🔴</div>
-                <div class="absolute -left-6 bottom-4 -rotate-12 text-4xl">🔵</div>
-            </div>
-
-            <div class="mt-6 flex gap-3">
-                <span class="h-5 w-5 rounded-full bg-red-500 shadow-lg"></span>
-                <span class="h-5 w-5 rounded-full bg-yellow-400 shadow-lg"></span>
-                <span class="h-5 w-5 rounded-full bg-green-500 shadow-lg"></span>
-                <span class="h-5 w-5 rounded-full bg-blue-500 shadow-lg"></span>
-            </div>
-
-        </section>
-
         <!-- Game menu -->
         <section class="relative z-10 flex w-full max-w-sm flex-col gap-4">
 
             <button
                 @click="startGame"
-                class="rounded-full border-4 border-red-300 bg-gradient-to-b from-red-400 to-red-700 px-8 py-4 text-3xl font-black uppercase tracking-wide text-white shadow-[0_8px_0_#781d24,0_12px_20px_rgba(0,0,0,0.3)] transition hover:-translate-y-1 hover:brightness-110 active:translate-y-2 active:shadow-none"
+                class="cursor-pointer rounded-full border-4 border-red-300 bg-gradient-to-b from-red-400 to-red-700 px-8 py-4 text-3xl font-black uppercase tracking-wide text-white shadow-[0_8px_0_#781d24,0_12px_20px_rgba(0,0,0,0.3)] transition hover:-translate-y-1 hover:brightness-110 active:translate-y-2 active:shadow-none"
                 style="-webkit-text-stroke: 1px #8f2525;"
             >
                 ▶ Play!
@@ -93,14 +60,14 @@ const openSettings = () => {
 
             <button
                 @click="openShop"
-                class="rounded-full border-4 border-red-300 bg-gradient-to-b from-red-400 to-red-700 px-8 py-3 text-2xl font-black uppercase text-white shadow-[0_7px_0_#781d24] transition hover:-translate-y-1 hover:brightness-110 active:translate-y-2 active:shadow-none"
+                class="cursor-pointer rounded-full border-4 border-red-300 bg-gradient-to-b from-red-400 to-red-700 px-8 py-3 text-2xl font-black uppercase text-white shadow-[0_7px_0_#781d24] transition hover:-translate-y-1 hover:brightness-110 active:translate-y-2 active:shadow-none"
             >
                 🛒 Shop
             </button>
 
             <button
                 @click="openStats"
-                class="rounded-full border-4 border-red-300 bg-gradient-to-b from-red-400 to-red-700 px-8 py-3 text-2xl font-black uppercase text-white shadow-[0_7px_0_#781d24] transition hover:-translate-y-1 hover:brightness-110 active:translate-y-2 active:shadow-none"
+                class="cursor-pointer rounded-full border-4 border-red-300 bg-gradient-to-b from-red-400 to-red-700 px-8 py-3 text-2xl font-black uppercase text-white shadow-[0_7px_0_#781d24] transition hover:-translate-y-1 hover:brightness-110 active:translate-y-2 active:shadow-none"
             >
                 🏆 Stats
             </button>
@@ -109,16 +76,16 @@ const openSettings = () => {
 
         <!-- Side icons -->
         <div class="absolute bottom-10 left-5 z-20 flex flex-col gap-4">
-            <button @click="openSettings" class="flex h-12 w-12 items-center justify-center rounded-xl border-2 border-white/30 bg-slate-900/50 text-2xl shadow-lg transition hover:scale-110">
+            <button @click="openSettings" class="cursor-pointer flex h-12 w-12 items-center justify-center rounded-xl border-2 border-white/30 bg-slate-900/50 text-2xl shadow-lg transition hover:scale-110">
                 ⚙️
             </button>
         </div>
 
         <div class="absolute bottom-10 right-5 z-20 flex flex-col gap-4">
-            <div class="flex h-12 w-12 items-center justify-center rounded-xl border-2 border-white/30 bg-green-500 text-2xl shadow-lg">
+            <div class="cursor-pointer flex h-12 w-12 items-center justify-center rounded-xl border-2 border-white/30 bg-green-500 text-2xl shadow-lg">
                 🎁
             </div>
-            <div class="flex h-12 w-12 items-center justify-center rounded-xl border-2 border-white/30 bg-blue-600 text-2xl shadow-lg">
+            <div class="cursor-pointer flex h-12 w-12 items-center justify-center rounded-xl border-2 border-white/30 bg-blue-600 text-2xl shadow-lg">
                 ⭐
             </div>
         </div>
